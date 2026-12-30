@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14111c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23e6c58f'/%3E%3C/svg%3E">
+<title>دکتر سحر موسوی شوشتری | پوست، مو و زیبایی (طرح ۳)</title>
+<link rel="preload" href="../assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/common.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="logo" href="#home"><i></i><span><b>دکتر سحر موسوی</b><small>پوست · مو · زیبایی</small></span></a>
+  <nav id="nav">
+    <a href="#lift">لیفت</a><a href="#inject">تزریق</a><a href="#skin">پوست</a><a href="#hair">مو</a><a href="#doctor">دکتر</a><a href="#videos">ویدیو</a><a href="#contact">تماس</a>
+  </nav>
+  <a class="round" data-href="phone" aria-label="تماس با مطب"><span data-icon="phone"></span></a>
+  <button class="round burger" data-menu="nav" aria-expanded="false" aria-label="منو"><i></i><i></i></button>
+</header>
+
+<div class="dots" id="dots" aria-hidden="true"></div>
+
+<main>
+<section class="stage hero" id="home" data-shape="face" data-side="right">
+  <div class="copy">
+    <p class="tag reveal">مطب زیبایی — زعفرانیه، تهران</p>
+    <h1 class="reveal">زیبایی،<br>با <em>دقتِ یک سوزن</em></h1>
+    <p class="reveal">دکتر سحر موسوی شوشتری<br><small>پزشک زیبایی، پوست و مو · نظام پزشکی <span data-info="code"></span></small></p>
+    <div class="actions reveal"><a class="btn" data-href="phone">رزرو وقت مشاوره</a><a class="btn line" href="#lift">کشف کنید</a></div>
+  </div>
+  <span class="scroll-cue">برای دیدن درمان‌ها اسکرول کنید<i></i></span>
+</section>
+
+<section class="stage" id="lift" data-shape="lift" data-side="left">
+  <div class="copy glass reveal">
+    <p class="tag">۰۱ — لیفت و کانتورینگ</p>
+    <h2>خطوط چهره، دوباره رو به بالا</h2>
+    <ul data-services="virtu,hifu,thread"></ul>
+  </div>
+</section>
+
+<section class="stage" id="inject" data-shape="syringe" data-side="right">
+  <div class="copy glass reveal">
+    <p class="tag">۰۲ — تزریق</p>
+    <h2>حجم و ظرافت، به اندازه</h2>
+    <ul data-services="filler,botox"></ul>
+    <p class="note">فقط محصولات دارای مجوز وزارت بهداشت و دارای تأییدیه تزریق می‌شود.</p>
+  </div>
+</section>
+
+<section class="stage" id="skin" data-shape="drop" data-side="left">
+  <div class="copy glass reveal">
+    <p class="tag">۰۳ — پوست</p>
+    <h2>شفافیتی که از عمق می‌آید</h2>
+    <ul data-services="laser,peel,prp,scar,sono"></ul>
+  </div>
+</section>
+
+<section class="stage" id="hair" data-shape="hair" data-side="right">
+  <div class="copy glass reveal">
+    <p class="tag">۰۴ — مو</p>
+    <h2>ریشه‌ها را جدی می‌گیریم</h2>
+    <ul data-services="hair,mole"></ul>
+  </div>
+</section>
+
+<section class="stage" id="doctor" data-shape="lotus" data-side="left">
+  <div class="copy glass reveal">
+    <div class="doc"><img src="../assets/img/portrait-c.webp" alt="دکتر سحر موسوی شوشتری" width="840" height="804" loading="lazy"><div><p class="tag">۰۵ — دکتر</p><h2>دکتر سحر موسوی</h2></div></div>
+    <p>دکترای حرفه‌ای پزشکی، با سابقه‌ی کار در استان کرمانشاه و از سال ۱۳۸۴ فعال در حوزه‌ی زیبایی در منطقه‌ی زعفرانیه‌ی تهران.</p>
+    <div class="nums"><span><b>+۲۰</b>سال در حوزه‌ی زیبایی</span><span><b>۲</b>مطب</span><span><b>۱۲</b>گروه خدمات</span></div>
+    <div class="shots"><img src="../assets/img/scene-virtu.webp" alt="ویرچو آر‌اف در مطب" loading="lazy" width="720" height="620"><img src="../assets/img/scene-laser.webp" alt="اتاق لیزر" loading="lazy" width="720" height="570"></div>
+  </div>
+</section>
+
+<div class="after">
+<section id="videos">
+  <header class="head reveal"><p class="tag">ویدیوها</p><h2>دکتر توضیح می‌دهد</h2></header>
+  <div class="slider reveal">
+    <button class="arr prev" data-slide="1" aria-label="قبلی">›</button>
+    <div class="vrow" data-videos></div>
+    <button class="arr next" data-slide="-1" aria-label="بعدی">‹</button>
+  </div>
+  <p class="center reveal"><a class="btn line" data-href="instagram">قبل و بعد در اینستاگرام</a></p>
+</section>
+
+<section>
+  <header class="head reveal"><p class="tag">پرسش‌ها</p><h2>پیش از مراجعه بدانید</h2></header>
+  <div class="narrow" data-faq></div>
+</section>
+
+<section id="contact">
+  <div class="contact glass reveal">
+    <p class="tag">تماس</p>
+    <h2>نوبت خود را رزرو کنید</h2>
+    <a class="big" data-href="phone"><span data-info="phoneFa"></span></a>
+    <a class="big sm" data-href="phone2"><span data-info="phone2Fa"></span></a>
+    <p><span data-info="address"></span><br>شعبه‌ی دوم: <span data-info="branch2"></span></p>
+    <div class="socials"><a data-href="instagram">اینستاگرام</a><a data-href="telegram">تلگرام</a><a data-href="bale">بله</a><a data-href="neshan">نشان</a><a data-href="google">گوگل‌مپ</a></div>
+  </div>
+</section>
+<footer>© دکتر سحر موسوی شوشتری — نسخه‌ی نمایشی</footer>
+</div>
+</main>
+
+<script src="../assets/js/common.js"></script>
+<script src="scene.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
