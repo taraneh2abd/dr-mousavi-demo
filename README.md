@@ -1,14 +1,9 @@
-# دموی وب‌سایت دکتر سحر موسوی شوشتری
+# دکتر سحر موسوی شوشتری — پوست، مو و زیبایی
 
-نسخه‌ی نمایشی برای انتخاب طرح (هنوز سایت رسمی نیست).
+وب‌سایت: [دکتر سحر موسوی شوشتری](https://taraneh2abd.github.io/dr-mousavi-demo/design-1/) · [مقالات](https://taraneh2abd.github.io/dr-mousavi-demo/design-1/articles/)
 
-- `design-1/` — یاس
-- `design-2/` — مروارید (نقشه‌ی تعاملی چهره)
-- `design-3/` — نور (صحنه‌ی سه‌بعدی)
+طرح‌های دیگر (نسخه‌ی نمایشی): [مروارید](https://taraneh2abd.github.io/dr-mousavi-demo/design-2/) · [نور](https://taraneh2abd.github.io/dr-mousavi-demo/design-3/)
 
-متن‌ها، خدمات، ویدیوها و اطلاعات تماس مشترک: `assets/js/common.js`
-(بعضی متن‌ها مستقیم داخل `index.html` هر طرح است.)
-
-اجرای محلی: `python -m http.server`
+راهنمای سئو و آمار: [SEO.md](SEO.md) · اجرای محلی: `python -m http.server`
 
 فونت‌ها: Vazirmatn و Markazi Text (مجوز OFL).
