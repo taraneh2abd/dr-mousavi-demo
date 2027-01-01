@@ -82,7 +82,7 @@
   function videoCards(el) {
     el.innerHTML = VIDEOS.map((v) => `
       <button class="vcard" data-reel="${v.id}" data-title="${v.title}" aria-label="پخش ویدیو: ${v.title}">
-        <img src="${IMG}${v.img}.webp" alt="${v.title}" loading="lazy" width="720" height="1280">
+        <img src="${IMG}${v.img}.webp" alt="${v.title}" loading="lazy" width="500" height="889">
         <span class="vplay">${icon("play")}</span><span class="vtitle">${v.title}</span>
       </button>`).join("");
     el.parentElement.querySelectorAll("[data-slide]").forEach((b) =>
@@ -143,6 +143,7 @@
       touched.forEach((k) => root.style.removeProperty(k));
       touched = Object.keys(vars);
       touched.forEach((k) => root.style.setProperty(k, vars[k]));
+      if (save) try { localStorage.setItem("mousavi-vars-" + design, JSON.stringify(vars)); } catch (e) { /* private mode */ }
       current = id;
       root.dataset.theme = id[0] === "#" ? "custom" : id;
       panel.querySelectorAll("[data-t]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.t === id));

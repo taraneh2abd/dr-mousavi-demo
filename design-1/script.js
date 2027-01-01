@@ -1,7 +1,10 @@
 (function () {
   const grid = document.getElementById("svc");
+  const A = "articles/";
+  const MORE = { virtu: A + "virtue-rf.html", hifu: A + "hifu.html", filler: A + "filler.html", laser: A + "co2-laser.html",
+    prp: "../design-2/articles/prp-vs-stem-cell.html", hair: "../design-3/articles/hair-loss-guide.html" };
   grid.innerHTML = Site.SERVICES.map((s) => `<article class="svc reveal" data-cat="${s.cat}">
-    <span class="ic">${Site.icon(s.icon)}</span><h3>${s.title}</h3><p>${s.text}</p></article>`).join("");
+    <span class="ic">${Site.icon(s.icon)}</span><h3>${s.title}</h3><p>${s.text}</p>${MORE[s.id] ? `<a class="more" href="${MORE[s.id]}">بیشتر درباره‌ی ${s.title} ←</a>` : ""}</article>`).join("");
 
   const tabs = document.querySelector(".tabs");
   tabs.innerHTML = Site.CATS.map(([id, n], i) => `<button role="tab" data-c="${id}" aria-selected="${!i}">${n}</button>`).join("");

@@ -31,10 +31,13 @@ nav .pill,nav .pill:hover{background:linear-gradient(120deg,var(--accent),var(--
 @keyframes drift{to{transform:translate(50px,40px) scale(1.15)}}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;position:relative}
 .chip{display:inline-block;padding:6px 18px;border-radius:99px;background:var(--tint);color:var(--accent);font-size:.8rem;font-weight:700;margin-bottom:22px}
-h1{font-size:clamp(2rem,4.6vw,3.5rem);font-weight:900;margin-bottom:18px}
-h1 em{font-style:normal;background:linear-gradient(100deg,var(--accent),var(--accent2),var(--accent));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+.display{color:var(--ink);line-height:1.55;font-size:clamp(2rem,4.6vw,3.5rem);font-weight:900;margin-bottom:18px}
+.display em{font-style:normal;background:linear-gradient(100deg,var(--accent),var(--accent2),var(--accent));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
 @keyframes shine{to{background-position:200% center}}
-.name{color:var(--ink);font-weight:800;font-size:1.15rem}
+.name{color:var(--ink);font-weight:800;font-size:1.15rem;line-height:1.95}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.float.rise{animation:bob 6s ease-in-out infinite}
+@keyframes rise{from{transform:translateY(24px)}}
 .lead{max-width:48ch;margin-bottom:28px}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 28px;border-radius:99px;background:linear-gradient(120deg,var(--accent),var(--accent2));color:#fff;font-weight:700;font-size:.9rem;box-shadow:0 14px 30px -10px var(--accent);transition:transform .25s,box-shadow .25s}
